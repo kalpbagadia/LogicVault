@@ -1,0 +1,1 @@
+Sample clue file is generated randomly at the start of Room 4 during each game.
